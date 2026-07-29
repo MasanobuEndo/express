@@ -3,7 +3,7 @@ const express = require("express");
 const router = express.Router();
 
 // 自分の接続文字列に変更
-const uri = "mongodb+srv://mencyan_db_user:****************@cluster0.nejjrbt.mongodb.net/?appName=Cluster0";
+const uri = "mongodb+srv://mencyan_db_user:sFfQbizfQ3DhFVtB@cluster0.nejjrbt.mongodb.net/?appName=Cluster0";
 
 const client = new MongoClient(uri);
 
